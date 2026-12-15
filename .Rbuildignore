@@ -1,0 +1,6 @@
+^\.DS_Store$
+^tests/\.DS_Store$
+^\.agents$
+^\.codex$
+^calibrate_trees\.R$
+^calibrate_trees_cli\.R$

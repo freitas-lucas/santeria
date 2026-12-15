@@ -1,0 +1,8 @@
+node	species_A	species_B	calibration	tL	tU	pL	pU	p	c	alpha	beta	location	scale	shape	df	p1	loc1	scale1	shape1	loc2	scale2	shape2
+14	Taffarel	Romario	B	4.4	4.87		1e-300															
+24	Taffarel	Aldair	U		1.25																	
+15	Cafu	Romario	L	3.52				0.1	0.5													
+16	Dunga	Romario	G							104.608	54.7											
+19	Dunga	Zinho	SN									2	1.5	6								
+18	Bebeto	Romario	ST									0.4754	0.0632	0.98	22.85							
+17	Viola	Romario	S2N													0.474	0.65	0.0365	3400	0.6502	0.1375	11409

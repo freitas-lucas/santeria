@@ -1,0 +1,19 @@
+Package: santeria
+Title: Add MCMCtree Calibrations to Phylogenetic Trees
+Version: 0.0.0.9000
+Authors@R: person("Lucas", "Freitas", role = c("aut", "cre"), email = "lucas.freitas@bristol.ac.uk")
+Author: Lucas Freitas
+Maintainer: Lucas Freitas <lucas.freitas@bristol.ac.uk>
+Description: Build PAML MCMCtree calibration labels from tabular data and add
+    them to phylogenetic trees.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports:
+    ape,
+    castor
+Suggests:
+    readxl,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.0.0
